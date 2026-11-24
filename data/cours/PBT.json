@@ -198,10 +198,6 @@
       {
         "saison": "Hiver",
         "annee": 2027
-      },
-      {
-        "saison": "Été",
-        "annee": 2027
       }
     ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/pbt-2007/",
@@ -239,42 +235,9 @@
             ]
           }
         ]
-      },
-      {
-        "trimestre": {
-          "saison": "Été",
-          "annee": 2027
-        },
-        "sections": [
-          {
-            "nom": "Z",
-            "seances": [
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 1110,
-                  "finMin": 1289
-                },
-                "du": "2027-05-03",
-                "au": "2027-06-22"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Jeudi",
-                  "debutMin": 1110,
-                  "finMin": 1289
-                },
-                "du": "2027-05-03",
-                "au": "2027-06-22"
-              }
-            ]
-          }
-        ]
       }
     ],
-    "horairesISO": "2026-11-10T00:32:55.842Z"
+    "horairesISO": "2026-11-24T02:06:16.989Z"
   },
   "PBT 1111": {
     "code": "PBT 1111",
@@ -417,11 +380,50 @@
     "prealables": null,
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [],
+    "trimestres": [
+      {
+        "saison": "Été",
+        "annee": 2027
+      }
+    ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/pbt-1002/",
     "scrapeISO": "2026-09-13T03:30:47.233Z",
-    "apercuHoraires": [],
-    "horairesISO": "2026-11-10T00:43:05.876Z"
+    "apercuHoraires": [
+      {
+        "trimestre": {
+          "saison": "Été",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "Z",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 1110,
+                  "finMin": 1289
+                },
+                "du": "2027-05-03",
+                "au": "2027-06-22"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 1110,
+                  "finMin": 1289
+                },
+                "du": "2027-05-03",
+                "au": "2027-06-22"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "horairesISO": "2026-11-24T02:16:33.602Z"
   },
   "PBT 2006": {
     "code": "PBT 2006",
@@ -798,6 +800,10 @@
       {
         "saison": "Automne",
         "annee": 2026
+      },
+      {
+        "saison": "Été",
+        "annee": 2027
       }
     ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/pbt-3010/",
@@ -835,9 +841,42 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Été",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "H",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 1110,
+                  "finMin": 1289
+                },
+                "du": "2027-05-03",
+                "au": "2027-06-22"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mercredi",
+                  "debutMin": 1110,
+                  "finMin": 1289
+                },
+                "du": "2027-05-03",
+                "au": "2027-06-22"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-10T00:47:23.917Z"
+    "horairesISO": "2026-11-24T02:20:46.484Z"
   },
   "PBT 2008": {
     "code": "PBT 2008",
