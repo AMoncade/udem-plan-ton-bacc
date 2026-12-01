@@ -92,6 +92,31 @@
         },
         "sections": [
           {
+            "nom": "X",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 1110,
+                  "finMin": 1289
+                },
+                "du": "2027-01-07",
+                "au": "2027-02-26"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 1110,
+                  "finMin": 1289
+                },
+                "du": "2027-03-08",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
             "nom": "Y",
             "seances": [
               {
@@ -167,6 +192,6 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-09T21:56:52.937Z"
+    "horairesISO": "2026-12-01T00:48:54.673Z"
   }
 }

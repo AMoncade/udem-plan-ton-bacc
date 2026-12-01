@@ -3216,6 +3216,51 @@
         },
         "sections": [
           {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-03-10",
+                "au": "2027-04-28"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mercredi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-03-10",
+                "au": "2027-04-28"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-03-10",
+                "au": "2027-04-28"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mercredi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-03-10",
+                "au": "2027-04-28"
+              }
+            ]
+          },
+          {
             "nom": "B",
             "seances": [
               {
@@ -3283,7 +3328,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-02T19:58:43.236Z"
+    "horairesISO": "2026-11-30T23:02:26.910Z"
   },
   "DIN 3019A": {
     "code": "DIN 3019A",
@@ -4507,6 +4552,10 @@
       {
         "saison": "Automne",
         "annee": 2026
+      },
+      {
+        "saison": "Hiver",
+        "annee": 2027
       }
     ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/din-5012/",
@@ -4532,7 +4581,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-11-30T23:03:09.891Z"
   },
   "DIN 4020": {
     "code": "DIN 4020",
