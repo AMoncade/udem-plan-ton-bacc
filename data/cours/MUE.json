@@ -7389,9 +7389,9 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 990,
-                  "finMin": 1109
+                  "jour": "Jeudi",
+                  "debutMin": 600,
+                  "finMin": 719
                 },
                 "du": "2027-01-07",
                 "au": "2027-02-26"
@@ -7399,9 +7399,9 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 990,
-                  "finMin": 1109
+                  "jour": "Jeudi",
+                  "debutMin": 600,
+                  "finMin": 719
                 },
                 "du": "2027-03-08",
                 "au": "2027-04-30"
@@ -7410,7 +7410,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-08T01:50:41.096Z"
   },
   "MUE 1552": {
     "code": "MUE 1552",
@@ -7481,9 +7482,9 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 990,
-                  "finMin": 1109
+                  "jour": "Jeudi",
+                  "debutMin": 600,
+                  "finMin": 719
                 },
                 "du": "2027-01-07",
                 "au": "2027-02-26"
@@ -7491,9 +7492,9 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 990,
-                  "finMin": 1109
+                  "jour": "Jeudi",
+                  "debutMin": 600,
+                  "finMin": 719
                 },
                 "du": "2027-03-08",
                 "au": "2027-04-30"
@@ -7502,7 +7503,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-08T01:50:43.497Z"
   },
   "MUE 1611": {
     "code": "MUE 1611",
@@ -9910,9 +9912,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T23:05:46.784Z"
+    "horairesISO": "2026-12-08T02:03:07.174Z"
   },
   "MUE 6462": {
     "code": "MUE 6462",
@@ -9996,9 +10030,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T23:05:48.994Z"
+    "horairesISO": "2026-12-08T02:03:08.368Z"
   },
   "MUE 6431": {
     "code": "MUE 6431",
@@ -32370,10 +32436,16 @@
     },
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [],
+    "trimestres": [
+      {
+        "saison": "Hiver",
+        "annee": 2027
+      }
+    ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/mue-1130/",
     "scrapeISO": "2026-09-13T04:30:53.046Z",
-    "apercuHoraires": []
+    "apercuHoraires": [],
+    "horairesISO": "2026-12-08T01:52:58.852Z"
   },
   "MUE 1423": {
     "code": "MUE 1423",
@@ -35899,10 +35971,16 @@
     "prealables": null,
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [],
+    "trimestres": [
+      {
+        "saison": "Hiver",
+        "annee": 2027
+      }
+    ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/mue-6181/",
     "scrapeISO": "2026-09-13T05:08:19.333Z",
-    "apercuHoraires": []
+    "apercuHoraires": [],
+    "horairesISO": "2026-12-08T02:47:04.549Z"
   },
   "MUE 6182": {
     "code": "MUE 6182",
@@ -35918,10 +35996,16 @@
     },
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [],
+    "trimestres": [
+      {
+        "saison": "Hiver",
+        "annee": 2027
+      }
+    ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/mue-6182/",
     "scrapeISO": "2026-09-13T05:08:22.053Z",
-    "apercuHoraires": []
+    "apercuHoraires": [],
+    "horairesISO": "2026-12-08T02:47:05.685Z"
   },
   "MUE 6261": {
     "code": "MUE 6261",
@@ -37831,9 +37915,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T22:42:26.754Z"
+    "horairesISO": "2026-12-08T01:48:56.825Z"
   },
   "MUE 3462": {
     "code": "MUE 3462",
@@ -37905,9 +38021,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T22:42:29.779Z"
+    "horairesISO": "2026-12-08T01:48:58.077Z"
   },
   "MUE 3463": {
     "code": "MUE 3463",
@@ -37979,9 +38127,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T22:42:32.986Z"
+    "horairesISO": "2026-12-08T01:48:59.308Z"
   },
   "MUE 3464": {
     "code": "MUE 3464",
@@ -38053,9 +38233,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T22:42:36.043Z"
+    "horairesISO": "2026-12-08T01:49:00.460Z"
   },
   "MUE 3465": {
     "code": "MUE 3465",
@@ -38127,9 +38339,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T22:42:38.203Z"
+    "horairesISO": "2026-12-08T01:49:01.650Z"
   },
   "MUE 3466": {
     "code": "MUE 3466",
@@ -38201,9 +38445,41 @@
             ]
           }
         ]
+      },
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
+            "nom": "B",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
       }
     ],
-    "horairesISO": "2026-11-02T22:42:40.411Z"
+    "horairesISO": "2026-12-08T01:49:02.851Z"
   },
   "MUE 1433": {
     "code": "MUE 1433",

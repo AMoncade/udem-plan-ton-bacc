@@ -9686,10 +9686,50 @@
     },
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [],
+    "trimestres": [
+      {
+        "saison": "Hiver",
+        "annee": 2027
+      }
+    ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/drt-3951/",
     "scrapeISO": "2026-09-11T18:41:29.541Z",
-    "apercuHoraires": []
+    "apercuHoraires": [
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-01-05",
+                "au": "2027-02-26"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-03-08",
+                "au": "2027-04-09"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "horairesISO": "2026-12-07T23:25:34.353Z"
   },
   "DRT 3965": {
     "code": "DRT 3965",
@@ -19541,8 +19581,8 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mardi",
-                  "debutMin": 1110,
-                  "finMin": 1289
+                  "debutMin": 930,
+                  "finMin": 1109
                 },
                 "du": "2027-05-03",
                 "au": "2027-06-11"
@@ -19551,8 +19591,8 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Jeudi",
-                  "debutMin": 1110,
-                  "finMin": 1289
+                  "debutMin": 930,
+                  "finMin": 1109
                 },
                 "du": "2027-05-03",
                 "au": "2027-06-11"
@@ -19561,8 +19601,8 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mardi",
-                  "debutMin": 1110,
-                  "finMin": 1289
+                  "debutMin": 930,
+                  "finMin": 1109
                 },
                 "du": "2027-06-14",
                 "au": "2027-06-18"
@@ -19572,7 +19612,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-23T22:23:48.154Z"
+    "horairesISO": "2026-12-07T23:48:52.715Z"
   },
   "DRT 6597": {
     "code": "DRT 6597",

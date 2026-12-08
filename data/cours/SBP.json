@@ -59,10 +59,6 @@
       {
         "saison": "Automne",
         "annee": 2026
-      },
-      {
-        "saison": "Hiver",
-        "annee": 2027
       }
     ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/sbp-6107/",
@@ -91,7 +87,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-08T03:52:20.103Z"
   },
   "SBP 6109": {
     "code": "SBP 6109",
@@ -1002,18 +999,49 @@
               {
                 "creneau": {
                   "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-01-11",
+                "au": "2027-01-22"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
                   "jour": "Mardi",
                   "debutMin": 1110,
                   "finMin": 1289
                 },
-                "du": "2027-01-04",
+                "du": "2027-01-11",
+                "au": "2027-01-15"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 540,
+                  "finMin": 719
+                },
+                "du": "2027-01-25",
+                "au": "2027-01-29"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 1110,
+                  "finMin": 1289
+                },
+                "du": "2027-02-01",
                 "au": "2027-02-05"
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-08T03:52:17.979Z"
   },
   "SBP 1000": {
     "code": "SBP 1000",
@@ -1787,7 +1815,7 @@
                   "genre": "attribue",
                   "jour": "Vendredi",
                   "debutMin": 510,
-                  "finMin": 689
+                  "finMin": 629
                 },
                 "du": "2027-01-25",
                 "au": "2027-01-29"
@@ -1807,7 +1835,7 @@
                   "genre": "attribue",
                   "jour": "Vendredi",
                   "debutMin": 750,
-                  "finMin": 869
+                  "finMin": 929
                 },
                 "du": "2027-02-15",
                 "au": "2027-02-19"
@@ -1837,7 +1865,7 @@
                   "genre": "attribue",
                   "jour": "Vendredi",
                   "debutMin": 750,
-                  "finMin": 929
+                  "finMin": 869
                 },
                 "du": "2027-03-08",
                 "au": "2027-03-12"
@@ -1857,7 +1885,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-17T00:23:22.799Z"
+    "horairesISO": "2026-12-08T03:20:04.561Z"
   },
   "SBP 1110": {
     "code": "SBP 1110",

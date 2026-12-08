@@ -2245,10 +2245,6 @@
       {
         "saison": "Automne",
         "annee": 2026
-      },
-      {
-        "saison": "Hiver",
-        "annee": 2027
       }
     ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/phm-6032/",
@@ -2296,49 +2292,9 @@
             ]
           }
         ]
-      },
-      {
-        "trimestre": {
-          "saison": "Hiver",
-          "annee": 2027
-        },
-        "sections": [
-          {
-            "nom": "A",
-            "seances": [
-              {
-                "creneau": {
-                  "genre": "nonAttribue"
-                },
-                "du": "2027-01-04",
-                "au": "2027-02-26"
-              },
-              {
-                "creneau": {
-                  "genre": "nonAttribue"
-                },
-                "du": "2027-03-08",
-                "au": "2027-04-02"
-              },
-              {
-                "creneau": {
-                  "genre": "nonAttribue"
-                },
-                "du": "2027-04-05",
-                "au": "2027-04-16"
-              },
-              {
-                "creneau": {
-                  "genre": "nonAttribue"
-                },
-                "du": "2027-04-26",
-                "au": "2027-04-30"
-              }
-            ]
-          }
-        ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-08T03:21:17.055Z"
   },
   "PHM 6084": {
     "code": "PHM 6084",
@@ -3562,6 +3518,26 @@
                   "finMin": 1139
                 },
                 "du": "2027-01-11",
+                "au": "2027-01-15"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-01-18",
+                "au": "2027-01-22"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 960,
+                  "finMin": 1139
+                },
+                "du": "2027-01-25",
                 "au": "2027-02-05"
               },
               {
@@ -3638,7 +3614,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-08T03:50:34.238Z"
   },
   "PHM 6014": {
     "code": "PHM 6014",

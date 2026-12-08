@@ -1902,7 +1902,7 @@
                   "finMin": 689
                 },
                 "du": "2027-01-07",
-                "au": "2027-02-12"
+                "au": "2027-01-22"
               },
               {
                 "creneau": {
@@ -1957,6 +1957,16 @@
               {
                 "creneau": {
                   "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-01-25",
+                "au": "2027-02-05"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
                   "jour": "Mardi",
                   "debutMin": 510,
                   "finMin": 959
@@ -1993,6 +2003,16 @@
                 },
                 "du": "2027-02-01",
                 "au": "2027-02-05"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-02-08",
+                "au": "2027-02-12"
               },
               {
                 "creneau": {
@@ -2099,7 +2119,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-02T21:32:53.775Z"
+    "horairesISO": "2026-12-08T00:53:05.849Z"
   },
   "ERT 2404": {
     "code": "ERT 2404",
@@ -2517,6 +2537,18 @@
         },
         "sections": [
           {
+            "nom": "X",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          },
+          {
             "nom": "X1",
             "seances": [
               {
@@ -2544,7 +2576,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-09T21:37:55.172Z"
+    "horairesISO": "2026-12-08T00:53:13.442Z"
   },
   "ERT 3401": {
     "code": "ERT 3401",
@@ -2938,16 +2970,6 @@
                   "debutMin": 510,
                   "finMin": 689
                 },
-                "du": "2027-02-15",
-                "au": "2027-02-19"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Vendredi",
-                  "debutMin": 510,
-                  "finMin": 689
-                },
                 "du": "2027-02-26",
                 "au": "2027-02-26"
               },
@@ -2986,7 +3008,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-23T23:19:44.369Z"
+    "horairesISO": "2026-12-08T00:53:17.943Z"
   },
   "ERT 3403": {
     "code": "ERT 3403",
