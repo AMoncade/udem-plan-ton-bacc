@@ -7621,10 +7621,50 @@
     "prealables": null,
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [],
+    "trimestres": [
+      {
+        "saison": "Hiver",
+        "annee": 2027
+      }
+    ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/drt-3502/",
     "scrapeISO": "2026-09-11T18:40:43.365Z",
-    "apercuHoraires": []
+    "apercuHoraires": [
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-01-07",
+                "au": "2027-02-25"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-03-08",
+                "au": "2027-04-09"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "horairesISO": "2026-12-15T07:06:02.031Z"
   },
   "DRT 3503": {
     "code": "DRT 3503",
@@ -16033,9 +16073,9 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Lundi",
-                  "debutMin": 750,
-                  "finMin": 929
+                  "jour": "Jeudi",
+                  "debutMin": 540,
+                  "finMin": 719
                 },
                 "du": "2027-01-07",
                 "au": "2027-02-26"
@@ -16043,9 +16083,9 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Lundi",
-                  "debutMin": 750,
-                  "finMin": 929
+                  "jour": "Jeudi",
+                  "debutMin": 540,
+                  "finMin": 719
                 },
                 "du": "2027-03-08",
                 "au": "2027-04-09"
@@ -16054,7 +16094,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-15T07:48:17.734Z"
   },
   "DRT 7002": {
     "code": "DRT 7002",

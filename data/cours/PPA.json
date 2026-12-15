@@ -6211,7 +6211,7 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Mardi",
+                  "jour": "Mercredi",
                   "debutMin": 510,
                   "finMin": 689
                 },
@@ -6220,7 +6220,10 @@
               },
               {
                 "creneau": {
-                  "genre": "nonAttribue"
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 689
                 },
                 "du": "2027-01-11",
                 "au": "2027-01-15"
@@ -6324,7 +6327,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-17T00:05:44.822Z"
+    "horairesISO": "2026-12-15T10:52:31.198Z"
   },
   "PPA 2550": {
     "code": "PPA 2550",
@@ -15771,6 +15774,26 @@
                   "finMin": 689
                 },
                 "du": "2027-01-07",
+                "au": "2027-01-15"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 930,
+                  "finMin": 1109
+                },
+                "du": "2027-01-11",
+                "au": "2027-01-15"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-01-18",
                 "au": "2027-01-22"
               },
               {
@@ -15780,7 +15803,7 @@
                   "debutMin": 510,
                   "finMin": 689
                 },
-                "du": "2027-01-11",
+                "du": "2027-01-18",
                 "au": "2027-01-22"
               },
               {
@@ -15821,12 +15844,22 @@
                   "finMin": 689
                 },
                 "du": "2027-02-01",
-                "au": "2027-02-12"
+                "au": "2027-02-05"
               },
               {
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Vendredi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-02-08",
+                "au": "2027-02-12"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
                   "debutMin": 510,
                   "finMin": 689
                 },
@@ -16178,7 +16211,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-12-01T03:13:29.941Z"
+    "horairesISO": "2026-12-15T10:55:21.641Z"
   },
   "PPA 2110": {
     "code": "PPA 2110",
@@ -17016,8 +17049,8 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mercredi",
-                  "debutMin": 510,
-                  "finMin": 689
+                  "debutMin": 480,
+                  "finMin": 659
                 },
                 "du": "2027-01-18",
                 "au": "2027-01-22"
@@ -17053,8 +17086,8 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mercredi",
-                  "debutMin": 510,
-                  "finMin": 689
+                  "debutMin": 480,
+                  "finMin": 659
                 },
                 "du": "2027-02-08",
                 "au": "2027-02-12"
@@ -17073,15 +17106,18 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mercredi",
-                  "debutMin": 510,
-                  "finMin": 689
+                  "debutMin": 480,
+                  "finMin": 659
                 },
                 "du": "2027-02-15",
                 "au": "2027-02-19"
               },
               {
                 "creneau": {
-                  "genre": "nonAttribue"
+                  "genre": "attribue",
+                  "jour": "Mercredi",
+                  "debutMin": 480,
+                  "finMin": 659
                 },
                 "du": "2027-02-22",
                 "au": "2027-02-26"
@@ -17117,7 +17153,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-15T10:55:28.912Z"
   },
   "PPA 2403": {
     "code": "PPA 2403",

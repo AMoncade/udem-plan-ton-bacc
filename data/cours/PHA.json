@@ -2671,6 +2671,10 @@
     "restrictionsBrut": null,
     "trimestres": [
       {
+        "saison": "Hiver",
+        "annee": 2027
+      },
+      {
         "saison": "Été",
         "annee": 2027
       }
@@ -2678,6 +2682,26 @@
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/pha-72012/",
     "scrapeISO": "2026-09-13T03:37:50.503Z",
     "apercuHoraires": [
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
+      },
       {
         "trimestre": {
           "saison": "Été",
@@ -2699,7 +2723,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-10T00:49:06.799Z"
+    "horairesISO": "2026-12-15T11:38:09.289Z"
   },
   "PHA 7211": {
     "code": "PHA 7211",

@@ -2447,49 +2447,11 @@
     "prealables": null,
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [
-      {
-        "saison": "Hiver",
-        "annee": 2027
-      }
-    ],
+    "trimestres": [],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/rel-2732/",
     "scrapeISO": "2026-09-13T04:22:09.216Z",
-    "apercuHoraires": [
-      {
-        "trimestre": {
-          "saison": "Hiver",
-          "annee": 2027
-        },
-        "sections": [
-          {
-            "nom": "A",
-            "seances": [
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Jeudi",
-                  "debutMin": 510,
-                  "finMin": 689
-                },
-                "du": "2027-01-07",
-                "au": "2027-02-26"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Jeudi",
-                  "debutMin": 510,
-                  "finMin": 689
-                },
-                "du": "2027-03-08",
-                "au": "2027-04-29"
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "apercuHoraires": [],
+    "horairesISO": "2026-12-15T10:58:37.870Z"
   },
   "REL 2733": {
     "code": "REL 2733",
@@ -4176,6 +4138,10 @@
     "restrictionsBrut": null,
     "trimestres": [
       {
+        "saison": "Hiver",
+        "annee": 2027
+      },
+      {
         "saison": "Été",
         "annee": 2027
       }
@@ -4183,7 +4149,7 @@
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/rel-6654/",
     "scrapeISO": "2026-09-13T04:45:13.282Z",
     "apercuHoraires": [],
-    "horairesISO": "2026-11-10T01:09:04.875Z"
+    "horairesISO": "2026-12-15T12:01:00.462Z"
   },
   "REL 6103": {
     "code": "REL 6103",

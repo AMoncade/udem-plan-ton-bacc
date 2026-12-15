@@ -39,7 +39,62 @@
     ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/opm-2164/",
     "scrapeISO": "2026-09-13T04:01:02.493Z",
-    "apercuHoraires": []
+    "apercuHoraires": [
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-01-11",
+                "au": "2027-01-15"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-02-08",
+                "au": "2027-02-12"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-03-15",
+                "au": "2027-03-19"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 480,
+                  "finMin": 719
+                },
+                "du": "2027-04-05",
+                "au": "2027-04-09"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "horairesISO": "2026-12-15T10:40:11.712Z"
   },
   "OPM 3162": {
     "code": "OPM 3162",
@@ -2149,13 +2204,43 @@
                 },
                 "du": "2026-12-14",
                 "au": "2026-12-18"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 869
+                },
+                "du": "2027-01-07",
+                "au": "2027-01-22"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-01-07",
+                "au": "2027-01-28"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 869
+                },
+                "du": "2027-01-29",
+                "au": "2027-01-29"
               }
             ]
           }
         ]
       }
     ],
-    "horairesISO": "2026-11-16T23:32:54.140Z"
+    "horairesISO": "2026-12-15T10:18:22.204Z"
   },
   "OPM 1152": {
     "code": "OPM 1152",
@@ -2529,8 +2614,18 @@
                   "debutMin": 750,
                   "finMin": 929
                 },
-                "du": "2027-04-05",
-                "au": "2027-04-09"
+                "du": "2027-03-08",
+                "au": "2027-03-12"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 929
+                },
+                "du": "2027-03-29",
+                "au": "2027-04-02"
               },
               {
                 "creneau": {
@@ -2546,7 +2641,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-15T10:18:37.389Z"
   },
   "OPM 2150": {
     "code": "OPM 2150",

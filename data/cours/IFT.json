@@ -1899,6 +1899,26 @@
                   "finMin": 1049
                 },
                 "du": "2027-01-07",
+                "au": "2027-01-19"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mercredi",
+                  "debutMin": 930,
+                  "finMin": 1049
+                },
+                "du": "2027-01-20",
+                "au": "2027-01-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mercredi",
+                  "debutMin": 930,
+                  "finMin": 1049
+                },
+                "du": "2027-01-21",
                 "au": "2027-02-19"
               },
               {
@@ -1916,7 +1936,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-02T21:16:23.092Z"
+    "horairesISO": "2026-12-15T08:10:03.604Z"
   },
   "IFT 2105": {
     "code": "IFT 2105",
@@ -7287,10 +7307,115 @@
     },
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [],
+    "trimestres": [
+      {
+        "saison": "Hiver",
+        "annee": 2027
+      }
+    ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/ift-3375/",
     "scrapeISO": "2026-09-11T17:36:04.598Z",
-    "apercuHoraires": []
+    "apercuHoraires": [
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "A",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 809
+                },
+                "du": "2027-01-07",
+                "au": "2027-02-12"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 630,
+                  "finMin": 749
+                },
+                "du": "2027-01-07",
+                "au": "2027-02-26"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 809
+                },
+                "du": "2027-02-22",
+                "au": "2027-02-26"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 809
+                },
+                "du": "2027-03-08",
+                "au": "2027-04-16"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 630,
+                  "finMin": 749
+                },
+                "du": "2027-03-08",
+                "au": "2027-04-16"
+              }
+            ]
+          },
+          {
+            "nom": "A101",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 810,
+                  "finMin": 929
+                },
+                "du": "2027-01-07",
+                "au": "2027-02-12"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 810,
+                  "finMin": 929
+                },
+                "du": "2027-02-22",
+                "au": "2027-02-26"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 810,
+                  "finMin": 929
+                },
+                "du": "2027-03-08",
+                "au": "2027-04-16"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "horairesISO": "2026-12-15T08:10:29.613Z"
   },
   "IFT 3655": {
     "code": "IFT 3655",
