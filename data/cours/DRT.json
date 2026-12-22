@@ -4205,7 +4205,29 @@
     ],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/drt-1912/",
     "scrapeISO": "2026-09-11T17:58:30.950Z",
-    "apercuHoraires": []
+    "apercuHoraires": [
+      {
+        "trimestre": {
+          "saison": "Hiver",
+          "annee": 2027
+        },
+        "sections": [
+          {
+            "nom": "F",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-07",
+                "au": "2027-04-30"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "horairesISO": "2026-12-21T19:29:00.387Z"
   },
   "DRT 2923": {
     "code": "DRT 2923",
@@ -20676,7 +20698,7 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Jeudi",
+                  "jour": "Mardi",
                   "debutMin": 930,
                   "finMin": 1109
                 },
@@ -20686,7 +20708,7 @@
               {
                 "creneau": {
                   "genre": "attribue",
-                  "jour": "Jeudi",
+                  "jour": "Mardi",
                   "debutMin": 930,
                   "finMin": 1109
                 },
@@ -20697,7 +20719,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-21T20:38:28.152Z"
   },
   "DRT 6468": {
     "code": "DRT 6468",

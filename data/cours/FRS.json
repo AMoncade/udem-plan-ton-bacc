@@ -1205,10 +1205,6 @@
         "annee": 2026
       },
       {
-        "saison": "Hiver",
-        "annee": 2027
-      },
-      {
         "saison": "Été",
         "annee": 2027
       }
@@ -1261,49 +1257,6 @@
       },
       {
         "trimestre": {
-          "saison": "Hiver",
-          "annee": 2027
-        },
-        "sections": [
-          {
-            "nom": "A",
-            "seances": [
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Samedi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-01-09",
-                "au": "2027-02-27"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Samedi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-03-13",
-                "au": "2027-04-03"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Samedi",
-                  "debutMin": 510,
-                  "finMin": 689
-                },
-                "du": "2027-04-10",
-                "au": "2027-04-10"
-              }
-            ]
-          }
-        ]
-      },
-      {
-        "trimestre": {
           "saison": "Été",
           "annee": 2027
         },
@@ -1336,7 +1289,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-09T21:57:27.556Z"
+    "horairesISO": "2026-12-21T21:26:33.937Z"
   },
   "FRS 1406": {
     "code": "FRS 1406",
@@ -1349,69 +1302,11 @@
     "prealables": null,
     "concomitantsBrut": null,
     "restrictionsBrut": null,
-    "trimestres": [
-      {
-        "saison": "Hiver",
-        "annee": 2027
-      }
-    ],
+    "trimestres": [],
     "url": "https://admission.umontreal.ca/cours-et-horaires/cours/frs-1406/",
     "scrapeISO": "2026-09-13T03:31:40.864Z",
-    "apercuHoraires": [
-      {
-        "trimestre": {
-          "saison": "Hiver",
-          "annee": 2027
-        },
-        "sections": [
-          {
-            "nom": "A",
-            "seances": [
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mercredi",
-                  "debutMin": 750,
-                  "finMin": 929
-                },
-                "du": "2027-01-11",
-                "au": "2027-02-26"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Lundi",
-                  "debutMin": 750,
-                  "finMin": 929
-                },
-                "du": "2027-01-11",
-                "au": "2027-02-26"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mercredi",
-                  "debutMin": 750,
-                  "finMin": 929
-                },
-                "du": "2027-03-08",
-                "au": "2027-03-12"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Lundi",
-                  "debutMin": 750,
-                  "finMin": 929
-                },
-                "du": "2027-03-08",
-                "au": "2027-03-12"
-              }
-            ]
-          }
-        ]
-      }
-    ]
+    "apercuHoraires": [],
+    "horairesISO": "2026-12-21T21:26:36.736Z"
   },
   "FRS 1508": {
     "code": "FRS 1508",

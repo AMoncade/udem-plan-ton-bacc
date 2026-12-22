@@ -1382,6 +1382,16 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mercredi",
+                  "debutMin": 690,
+                  "finMin": 749
+                },
+                "du": "2027-01-04",
+                "au": "2027-01-08"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mercredi",
                   "debutMin": 510,
                   "finMin": 689
                 },
@@ -1513,7 +1523,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-16T22:20:01.646Z"
+    "horairesISO": "2026-12-21T21:56:50.642Z"
   },
   "MMD 1046": {
     "code": "MMD 1046",
@@ -1590,6 +1600,16 @@
                   "jour": "Lundi",
                   "debutMin": 510,
                   "finMin": 689
+                },
+                "du": "2027-02-22",
+                "au": "2027-02-26"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 750,
+                  "finMin": 929
                 },
                 "du": "2027-02-22",
                 "au": "2027-02-26"
@@ -1983,7 +2003,8 @@
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-21T21:56:52.966Z"
   },
   "MMD 1047": {
     "code": "MMD 1047",
@@ -8268,6 +8289,16 @@
                 },
                 "du": "2026-09-01",
                 "au": "2026-09-01"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 780,
+                  "finMin": 959
+                },
+                "du": "2026-11-27",
+                "au": "2026-11-27"
               }
             ]
           },
@@ -8289,7 +8320,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-02T23:30:12.308Z"
+    "horairesISO": "2026-12-21T23:01:06.736Z"
   },
   "MMD 1139": {
     "code": "MMD 1139",
@@ -17607,18 +17638,8 @@
                   "debutMin": 510,
                   "finMin": 689
                 },
-                "du": "2027-01-07",
+                "du": "2027-01-21",
                 "au": "2027-02-04"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Jeudi",
-                  "debutMin": 510,
-                  "finMin": 689
-                },
-                "du": "2027-02-18",
-                "au": "2027-02-18"
               },
               {
                 "creneau": {
@@ -17691,11 +17712,26 @@
                 "au": "2027-05-06"
               }
             ]
+          },
+          {
+            "nom": "T",
+            "seances": [
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 510,
+                  "finMin": 689
+                },
+                "du": "2027-01-21",
+                "au": "2027-04-30"
+              }
+            ]
           }
         ]
       }
     ],
-    "horairesISO": "2026-12-08T02:28:50.288Z"
+    "horairesISO": "2026-12-21T23:01:36.397Z"
   },
   "MMD 2223": {
     "code": "MMD 2223",
@@ -18219,7 +18255,7 @@
                   "finMin": 719
                 },
                 "du": "2027-01-08",
-                "au": "2027-04-08"
+                "au": "2027-01-08"
               },
               {
                 "creneau": {
@@ -18499,7 +18535,7 @@
                   "finMin": 719
                 },
                 "du": "2027-01-14",
-                "au": "2027-04-14"
+                "au": "2027-01-14"
               },
               {
                 "creneau": {
@@ -18716,7 +18752,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-02T23:30:44.800Z"
+    "horairesISO": "2026-12-21T23:01:39.445Z"
   },
   "MMD 2224": {
     "code": "MMD 2224",
@@ -19057,16 +19093,6 @@
                   "genre": "attribue",
                   "jour": "Vendredi",
                   "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-09",
-                "au": "2027-04-09"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Vendredi",
-                  "debutMin": 510,
                   "finMin": 689
                 },
                 "du": "2027-04-09",
@@ -19239,8 +19265,8 @@
                   "debutMin": 510,
                   "finMin": 719
                 },
-                "du": "2027-04-16",
-                "au": "2027-04-16"
+                "du": "2027-04-09",
+                "au": "2027-04-09"
               },
               {
                 "creneau": {
@@ -19421,6 +19447,96 @@
                 },
                 "du": "2027-04-16",
                 "au": "2027-04-16"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Vendredi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-16",
+                "au": "2027-04-16"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mardi",
+                  "debutMin": 510,
+                  "finMin": 719
+                },
+                "du": "2027-04-20",
+                "au": "2027-04-20"
               },
               {
                 "creneau": {
@@ -19518,86 +19634,6 @@
                   "jour": "Mardi",
                   "debutMin": 510,
                   "finMin": 689
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
-                },
-                "du": "2027-04-20",
-                "au": "2027-04-20"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mardi",
-                  "debutMin": 510,
-                  "finMin": 719
                 },
                 "du": "2027-04-20",
                 "au": "2027-04-20"
@@ -19707,7 +19743,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-12-08T02:28:52.660Z"
+    "horairesISO": "2026-12-21T23:01:41.535Z"
   },
   "MMD 22262": {
     "code": "MMD 22262",
@@ -27410,8 +27446,28 @@
                   "debutMin": 1110,
                   "finMin": 1229
                 },
-                "du": "2027-01-07",
-                "au": "2027-02-26"
+                "du": "2027-01-11",
+                "au": "2027-01-15"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 1110,
+                  "finMin": 1229
+                },
+                "du": "2027-01-25",
+                "au": "2027-01-29"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 1110,
+                  "finMin": 1229
+                },
+                "du": "2027-02-08",
+                "au": "2027-02-12"
               },
               {
                 "creneau": {
@@ -27421,13 +27477,34 @@
                   "finMin": 1229
                 },
                 "du": "2027-03-08",
-                "au": "2027-04-02"
+                "au": "2027-03-12"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 1110,
+                  "finMin": 1229
+                },
+                "du": "2027-04-05",
+                "au": "2027-04-09"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Lundi",
+                  "debutMin": 1110,
+                  "finMin": 1229
+                },
+                "du": "2027-04-19",
+                "au": "2027-04-23"
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-21T23:21:57.143Z"
   },
   "MMD 63252": {
     "code": "MMD 63252",
@@ -27489,47 +27566,28 @@
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mercredi",
-                  "debutMin": 990,
-                  "finMin": 1109
+                  "debutMin": 1050,
+                  "finMin": 1229
                 },
                 "du": "2027-01-11",
-                "au": "2027-01-17"
+                "au": "2027-02-28"
               },
               {
                 "creneau": {
                   "genre": "attribue",
                   "jour": "Mercredi",
-                  "debutMin": 990,
-                  "finMin": 1109
-                },
-                "du": "2027-02-08",
-                "au": "2027-02-14"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mercredi",
-                  "debutMin": 930,
-                  "finMin": 1049
+                  "debutMin": 1050,
+                  "finMin": 1229
                 },
                 "du": "2027-03-08",
-                "au": "2027-03-14"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mercredi",
-                  "debutMin": 930,
-                  "finMin": 1049
-                },
-                "du": "2027-04-12",
-                "au": "2027-04-18"
+                "au": "2027-04-30"
               }
             ]
           }
         ]
       }
-    ]
+    ],
+    "horairesISO": "2026-12-21T23:17:09.391Z"
   },
   "MMD 6020": {
     "code": "MMD 6020",

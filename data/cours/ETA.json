@@ -6644,18 +6644,8 @@
                   "debutMin": 1050,
                   "finMin": 1229
                 },
-                "du": "2027-01-11",
-                "au": "2027-01-15"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Jeudi",
-                  "debutMin": 1050,
-                  "finMin": 1229
-                },
                 "du": "2027-01-18",
-                "au": "2027-02-05"
+                "au": "2027-01-22"
               },
               {
                 "creneau": {
@@ -6675,6 +6665,16 @@
                   "finMin": 1229
                 },
                 "du": "2027-02-15",
+                "au": "2027-02-19"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 1050,
+                  "finMin": 1229
+                },
+                "du": "2027-02-22",
                 "au": "2027-02-26"
               },
               {
@@ -6685,16 +6685,6 @@
                   "finMin": 1229
                 },
                 "du": "2027-03-08",
-                "au": "2027-03-19"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Jeudi",
-                  "debutMin": 1050,
-                  "finMin": 1229
-                },
-                "du": "2027-03-22",
                 "au": "2027-03-26"
               },
               {
@@ -6705,7 +6695,17 @@
                   "finMin": 1229
                 },
                 "du": "2027-03-29",
-                "au": "2027-04-23"
+                "au": "2027-04-02"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Jeudi",
+                  "debutMin": 1050,
+                  "finMin": 1229
+                },
+                "du": "2027-04-05",
+                "au": "2027-04-30"
               }
             ]
           },
@@ -6890,7 +6890,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-11-09T22:01:21.169Z"
+    "horairesISO": "2026-12-21T21:31:46.003Z"
   },
   "ETA 6400": {
     "code": "ETA 6400",
@@ -8775,31 +8775,6 @@
         },
         "sections": [
           {
-            "nom": "V",
-            "seances": [
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mercredi",
-                  "debutMin": 1050,
-                  "finMin": 1229
-                },
-                "du": "2027-01-11",
-                "au": "2027-02-26"
-              },
-              {
-                "creneau": {
-                  "genre": "attribue",
-                  "jour": "Mercredi",
-                  "debutMin": 1050,
-                  "finMin": 1229
-                },
-                "du": "2027-03-08",
-                "au": "2027-04-23"
-              }
-            ]
-          },
-          {
             "nom": "X",
             "seances": [
               {
@@ -8810,7 +8785,14 @@
                   "finMin": 1229
                 },
                 "du": "2027-01-11",
-                "au": "2027-02-26"
+                "au": "2027-01-15"
+              },
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
+                "du": "2027-01-18",
+                "au": "2027-02-19"
               },
               {
                 "creneau": {
@@ -8819,7 +8801,24 @@
                   "debutMin": 1050,
                   "finMin": 1229
                 },
+                "du": "2027-02-22",
+                "au": "2027-02-26"
+              },
+              {
+                "creneau": {
+                  "genre": "nonAttribue"
+                },
                 "du": "2027-03-08",
+                "au": "2027-04-16"
+              },
+              {
+                "creneau": {
+                  "genre": "attribue",
+                  "jour": "Mercredi",
+                  "debutMin": 1050,
+                  "finMin": 1229
+                },
+                "du": "2027-04-19",
                 "au": "2027-04-23"
               }
             ]
@@ -8860,7 +8859,7 @@
         ]
       }
     ],
-    "horairesISO": "2026-12-15T09:05:02.173Z"
+    "horairesISO": "2026-12-21T21:54:03.067Z"
   },
   "ETA 3550": {
     "code": "ETA 3550",
